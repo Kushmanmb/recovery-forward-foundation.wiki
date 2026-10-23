@@ -1,157 +1,53 @@
-Recovery Forward Foundation
-
-Recovery. Hope. Opportunity. A Future Worth Building.
-
-Welcome to the official GitHub Wiki for Recovery Forward Foundation Incorporated, an Indiana nonprofit corporation dedicated to helping individuals affected by substance use disorders rebuild their lives and move toward lasting recovery.
-
-🌐 Official Website: https://recoveryforwardfoundation.org
-📧 Contact: contact@recoveryforwardfoundation.org
-
-⸻
-
-🌟 Our Mission
-
-Our mission is to support individuals on their journey toward sustained recovery by providing recovery-support resources, education, opportunities for assistance, and pathways to successful community reintegration.
-
-We believe that a person’s past does not have to determine their future.
-
-Recovery is not the end of the story. It is the beginning of a new chapter.
-
-📚 Wiki Navigation
-
-This Wiki serves as the foundation’s public documentation and knowledge center.
-
-* Our Mission & Vision — Why we exist and what we hope to accomplish.
-* Recovery Programs — Education, outreach, recovery support, and community reintegration.
-* Recovery Grants — Planned financial assistance programs and eligibility verification.
-* Governance & Transparency — Organizational oversight, accountability, and policies.
-* Technology & Infrastructure — Our website, applications, and supporting systems.
-* Partnerships & Community Outreach — Opportunities for collaboration.
-* Development Roadmap — Current priorities and future goals.
-
-Additional Wiki pages will be developed for these topics.
-
-💙 Recovery Programs
-
-Our areas of focus include:
-
-Recovery Support
-
-Connecting individuals with helpful information, services, and community resources.
-
-Education & Awareness
-
-Promoting recovery awareness through educational outreach, community partnerships, and public engagement.
-
-Community Reintegration
-
-Supporting the transition toward employment, independence, stability, and meaningful community participation.
-
-Recovery Achievement Recognition
-
-Developing programs that recognize verified recovery milestones and encourage continued progress.
-
-Recovery Grant Initiative
-
-Developing a structured assistance program with eligibility verification, independent oversight, and accountability safeguards.
-
-Program availability and grant applications will be announced through official foundation channels.
-
-🖥️ Technology & Digital Infrastructure
-
-Recovery Forward Foundation is developing an integrated digital ecosystem to support secure, accountable operations.
-
-Official Website
-
-Our public website provides information about the foundation, its mission, and developing programs.
-
-Presidential Command Center
-
-A planned private administrative system for organizational management, board operations, financial oversight, and secure communications.
-
-Recovery Grant Registry
-
-A specialized system designed to record recovery achievement verification, manage grant eligibility workflows, and reduce duplicate awards.
-
-DevToolski
-
-A development and infrastructure management platform intended to connect deployment services, code repositories, monitoring systems, and operational workflows.
-
-GitHub
-
-Our development repositories support version control, documentation, software maintenance, and collaborative improvement.
-
-🏛️ Governance & Accountability
-
-Recovery Forward Foundation is committed to:
-
-* Responsible nonprofit governance.
-* Ethical financial management.
-* Independent review and appropriate approval controls.
-* Transparency and accurate recordkeeping.
-* Protection of confidential applicant information.
-* Prevention of conflicts of interest.
-* Responsible stewardship of charitable resources.
-
-Federal tax-exempt recognition should not be assumed until the foundation’s applicable IRS status has been confirmed.
-
-🤝 Partnerships & Community Involvement
-
-We welcome conversations with:
-
-* Recovery organizations and treatment providers.
-* Community leaders and nonprofit organizations.
-* Employers and workforce development programs.
-* Educational institutions.
-* Volunteers, supporters, and prospective partners.
-
-Together, we can create opportunities that extend beyond treatment and support long-term recovery.
-
-🚀 Development Roadmap
-
-Foundation Infrastructure
-
-* Establish and maintain organizational governance.
-* Develop official policies and operating procedures.
-* Strengthen public communications and transparency.
-
-Digital Operations
-
-* Continue developing the Presidential Command Center.
-* Integrate secure organizational systems.
-* Improve monitoring, testing, and deployment workflows.
-
-Recovery Programs
-
-* Establish documented eligibility and review procedures.
-* Develop provider and community partnerships.
-* Prepare recovery-support initiatives for responsible implementation.
-
-Long-Term Vision
-
-* Expand educational and outreach opportunities.
-* Build sustainable partnerships and funding.
-* Increase access to recovery-support resources.
-* Help individuals build meaningful futures.
-
-🔒 Privacy & Security
-
-This Wiki is intended for public documentation only.
-
-Do not publish confidential applicant information, treatment records, private administrative credentials, API tokens, recovery verification evidence, or other sensitive personal information.
-
-📬 Contact & Official Resources
-
-Recovery Forward Foundation Incorporated
-
-Website: https://recoveryforwardfoundation.org
-
-Email: contact@recoveryforwardfoundation.org
-
-GitHub: https://github.com/Kushmanmb/recovery-forward-foundation
-
-⸻
-
-Recovery Forward Foundation — Your Next Step Forward.
-
-Our mission is bigger than addiction. It is about rebuilding lives, restoring hope, and creating opportunities for lasting change.
+<p style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">💙 Recovery Forward Foundation</span></p>
+<p style="margin: 0.0px 0.0px 14.0px 0.0px; font: 21.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 21.00px; font-kerning: none">Your Next Step Forward</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Recovery. Hope. Opportunity. A Future Worth Building.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Welcome to the official documentation and development Wiki for </span><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Recovery Forward Foundation Incorporated</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">, an Indiana nonprofit public benefit corporation.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Our mission is to support individuals affected by substance use disorders through recovery resources, education, community partnerships, and opportunities for meaningful change.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Your past does not define your future.</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🧭 Explore Our Foundation</span></p>
+
+Section | Description
+-- | --
+🏠 [[Home]] | Official Wiki homepage
+🎯 [[Mission & Vision]] | Our purpose, values, and long-term vision
+💙 [[Recovery Programs]] | Recovery support and community initiatives
+🏅 [[Recovery Grants]] | Grant initiative, eligibility, and verification
+🏛️ [[Governance & Transparency]] | Leadership, board oversight, and accountability
+🤝 [[Partnerships & Outreach]] | Community partnerships and collaboration
+🛡️ [[Security & Privacy]] | Information protection and security principles
+🖥️ [[Technology & Infrastructure]] | Applications, hosting, and digital systems
+🚀 [[Development Roadmap]] | Organizational milestones and future plans
+
+
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">[[Explore Technology &amp; Infrastructure]]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🏛️ Responsible Governance</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Our organizational development emphasizes ethical leadership, independent oversight, transparency, and protection of charitable resources.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">The foundation is working toward a five-member board structure, documented governance policies, responsible financial procedures, and secure organizational recordkeeping.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">[[Explore Governance &amp; Transparency]]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🤝 Build the Future With Us</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">We welcome conversations with community organizations, treatment providers, schools, correctional and reentry programs, employers, volunteers, corporate supporters, and recovery advocates.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Together, we can build stronger communities and create more opportunities for recovery.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">[[Explore Partnerships &amp; Outreach]]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🚀 Development &amp; Future Vision</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Our roadmap outlines the steps required to establish responsible nonprofit operations, complete our administrative technology, prepare charitable assistance programs, and expand recovery-focused outreach.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Our priority is not simply to build more technology. It is to build technology that helps us serve people more effectively.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">[[View Development Roadmap]]</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">🔗 Official Resources</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">🌐 </span><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Website:</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none"> https://recoveryforwardfoundation.org</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">📧 </span><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Email:</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none"> contact@recoveryforwardfoundation.org</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">💻 </span><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">GitHub:</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none"> https://github.com/Kushmanmb/recovery-forward-foundation</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">📚 </span><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Documentation:</span><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none"> https://github.com/Kushmanmb/recovery-forward-foundation/wiki</span></p>
+<p style="margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Times New Roman'; color: #808080; -webkit-text-stroke: #808080; min-height: 13.8px"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 12.00px; font-kerning: none"></span><br></p>
+<p style="margin: 0.0px 0.0px 14.9px 0.0px; font: 24.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 24.00px; font-kerning: none">💙 Every Step Forward Matters</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Every person deserves dignity.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Every recovery journey deserves encouragement.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'Times New Roman'; font-weight: normal; font-style: normal; font-size: 18.00px; font-kerning: none">Every second chance creates an opportunity.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Recovery Forward Foundation Incorporated</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-ItalicMT'; font-weight: normal; font-style: italic; font-size: 18.00px; font-kerning: none">Your Next Step Forward.</span></p>
+<p style="margin: 0.0px 0.0px 12.0px 0.0px; font: 18.0px 'Times New Roman'; -webkit-text-stroke: #000000"><span style="font-family: 'TimesNewRomanPS-BoldMT'; font-weight: bold; font-style: normal; font-size: 18.00px; font-kerning: none">Together, We Move Recovery Forward.</span></p>
+<br class="Apple-interchange-newline">
