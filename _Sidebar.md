@@ -23,6 +23,7 @@ Your Next Step Forward
 - ⚙️ [[DevToolski Integration]]
 - 🏛️ [[Presidential Command Center]]
 - 👥 [[Board of Directors & Leadership]]
+- 📜 [[Official Policies & Procedures]]
 
 ⸻
 
