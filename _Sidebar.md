@@ -14,7 +14,7 @@ Your Next Step Forward
 - 🎯 [[Mission & Vision]]
 - 💙 [[Recovery Programs]]
 - 🏅 [[Recovery Grants]]
-* 🏛️ Governance & Transparency
+- 🏛️ [[Governance & Transparency]]
 * 🛡️ Security & Privacy
 * 🤝 Partnerships & Outreach
 * 🚀 Development Roadmap
