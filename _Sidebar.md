@@ -16,7 +16,7 @@ Your Next Step Forward
 - 🏅 [[Recovery Grants]]
 - 🏛️ [[Governance & Transparency]]
 - 🛡️ [[Security & Privacy]]
-* 🤝 Partnerships & Outreach
+- 🤝 [[Partnerships & Outreach]]
 * 🚀 Development Roadmap
 
 ⸻
