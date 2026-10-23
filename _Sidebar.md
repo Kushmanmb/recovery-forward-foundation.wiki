@@ -19,6 +19,8 @@ Your Next Step Forward
 - 🤝 [[Partnerships & Outreach]]
 - 🚀 [[Development Roadmap]]
 - 📊 [[Live Project Dashboard]]
+- 📡 [[Operations & Monitoring]]
+
 ⸻
 
 🔗 Official Resources
