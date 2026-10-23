@@ -24,6 +24,7 @@ Your Next Step Forward
 - 🏛️ [[Presidential Command Center]]
 - 👥 [[Board of Directors & Leadership]]
 - 📜 [[Official Policies & Procedures]]
+- ⚖️ [[Legal & Regulatory Compliance]]
 
 ⸻
 
