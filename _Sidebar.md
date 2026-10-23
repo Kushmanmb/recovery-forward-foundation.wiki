@@ -18,7 +18,7 @@ Your Next Step Forward
 - 🛡️ [[Security & Privacy]]
 - 🤝 [[Partnerships & Outreach]]
 - 🚀 [[Development Roadmap]]
-
+- 📊 [[Live Project Dashboard]]
 ⸻
 
 🔗 Official Resources
