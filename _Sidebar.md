@@ -20,6 +20,7 @@ Your Next Step Forward
 - 🚀 [[Development Roadmap]]
 - 📊 [[Live Project Dashboard]]
 - 📡 [[Operations & Monitoring]]
+- ⚙️ [[DevToolski Integration]]
 
 ⸻
 
