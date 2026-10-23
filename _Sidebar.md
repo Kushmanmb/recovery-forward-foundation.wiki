@@ -13,7 +13,7 @@ Your Next Step Forward
 
 - 🎯 [[Mission & Vision]]
 - 💙 [[Recovery Programs]]
-* 🏅 Recovery Grants
+- 🏅 [[Recovery Grants]]
 * 🏛️ Governance & Transparency
 * 🛡️ Security & Privacy
 * 🤝 Partnerships & Outreach
