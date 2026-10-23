@@ -11,7 +11,7 @@ Your Next Step Forward
 
 📖 Documentation — Coming Soon
 
-* 🎯 Mission & Vision
+- 🎯 [[Mission & Vision]]
 * 💙 Recovery Programs
 * 🏅 Recovery Grants
 * 🏛️ Governance & Transparency
