@@ -22,6 +22,7 @@ Your Next Step Forward
 - 📡 [[Operations & Monitoring]]
 - ⚙️ [[DevToolski Integration]]
 - 🏛️ [[Presidential Command Center]]
+- 👥 [[Board of Directors & Leadership]]
 
 ⸻
 
