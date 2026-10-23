@@ -17,7 +17,7 @@ Your Next Step Forward
 - 🏛️ [[Governance & Transparency]]
 - 🛡️ [[Security & Privacy]]
 - 🤝 [[Partnerships & Outreach]]
-* 🚀 Development Roadmap
+- 🚀 [[Development Roadmap]]
 
 ⸻
 
