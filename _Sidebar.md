@@ -12,7 +12,7 @@ Your Next Step Forward
 📖 Documentation — Coming Soon
 
 - 🎯 [[Mission & Vision]]
-* 💙 Recovery Programs
+- 💙 [[Recovery Programs]]
 * 🏅 Recovery Grants
 * 🏛️ Governance & Transparency
 * 🛡️ Security & Privacy
