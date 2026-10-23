@@ -14,7 +14,7 @@ Documentation — Coming Soon
 * 💙 Recovery Programs
 * 🏅 Recovery Grants
 * 🏛️ Governance & Transparency
-* 🖥️ Technology & Infrastructure
+- 🖥️ [[Technology & Infrastructure]]
 * 🛡️ Security & Privacy
 * 🤝 Partnerships & Outreach
 * 🚀 Development Roadmap
